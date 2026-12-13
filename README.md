@@ -66,3 +66,4 @@ Yes, the browser lists violins, violas, cellos, and basses as separate patches y
 Cinestrings is a product of Cinesamples and runs in Native Instruments Kontakt. Kontakt, Windows, and macOS are trademarks of their respective owners.
 
 <!-- m:fe9f476477 -->
+
